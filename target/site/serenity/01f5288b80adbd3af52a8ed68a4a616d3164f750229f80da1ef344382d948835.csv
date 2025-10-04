@@ -1,0 +1,4 @@
+"Story","Title","Result","Date","Stability","Duration (s)"
+"Crear lista de reproduccion en Youtube","Crear lista de reproduccion y agregar cancion","SUCCESS","2021-12-16T19:24:31.533-05:00[America/Bogota]","0.0","25.49"
+"Dar like a un video","Entrar a un video y dar like","SUCCESS","2021-12-16T19:24:58.528-05:00[America/Bogota]","0.0","37.24"
+"Agregar canción a la lista de reproducción y escucharla","Agregar a la playlist una cancionsusos show","SUCCESS","2021-12-16T19:25:36.494-05:00[America/Bogota]","0.0","63.91"
